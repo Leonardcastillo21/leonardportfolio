@@ -18,8 +18,8 @@ Personal graphic designer portfolio website.
 - Smooth scrolling navigation
 - Mobile navigation
 - Scroll reveal animations
-- Six graphic design portfolio projects
-- Five video portfolio slots
+- Four graphic design portfolio projects
+- One video portfolio slots
 - Skills and software section
 - Contact section
 - Downloadable CV
@@ -56,5 +56,3 @@ Output Directory: ./
 Leonard Castillo
 
 Graphic Designer & Visual Creative
-
-Open to opportunities in Dubai, UAE.
