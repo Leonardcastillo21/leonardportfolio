@@ -1027,3 +1027,80 @@ button {
     transform: none;
   }
 }
+
+
+
+/* =====================================
+   CONTACT EMAIL IMPROVEMENTS
+===================================== */
+
+.contact-content {
+  padding: 90px 0 100px;
+}
+
+.contact-content h2 {
+  letter-spacing: -6px;
+  line-height: .88;
+  margin-bottom: 0;
+}
+
+.contact-description {
+  margin-top: 30px;
+  margin-bottom: 25px;
+}
+
+.contact-email {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 30px;
+}
+
+.contact-email-label {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  color: rgba(255,255,255,.7);
+}
+
+.contact-email-address {
+  font-size: clamp(16px, 2vw, 23px);
+  font-weight: 800;
+  letter-spacing: -.5px;
+  transition: .3s ease;
+  border-bottom: 1px solid rgba(255,255,255,.5);
+  padding-bottom: 5px;
+}
+
+.contact-email-address:hover {
+  color: var(--black);
+  border-color: var(--black);
+}
+
+.contact-email-hint {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: rgba(255,255,255,.65);
+}
+
+/* CONTACT RESPONSIVE */
+
+@media (max-width: 700px) {
+  .contact-content {
+    padding: 65px 0 75px;
+  }
+
+  .contact-content h2 {
+    font-size: clamp(48px, 11vw, 65px);
+    letter-spacing: -4px;
+    line-height: .9;
+  }
+
+  .contact-email-address {
+    font-size: 16px;
+    overflow-wrap: anywhere;
+  }
+}
+
